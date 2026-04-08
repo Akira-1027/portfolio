@@ -1,0 +1,159 @@
+/* =========================
+   Base
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  color: #303030;
+  line-height: 1.7;
+  background: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   Header
+========================= */
+.header {
+  border-bottom: 1px solid #eee;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.nav {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #303030;
+}
+
+/* =========================
+   Hero
+========================= */
+.hero {
+  padding: 80px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.hero-text h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.role {
+  color: #5b8dff;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   About
+========================= */
+.about {
+  background: #f9f9f9;
+  padding: 80px 0;
+}
+
+.about-inner {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-text h3 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   Skills
+========================= */
+.skills {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.skills h3 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.skill img {
+  width: 120px;
+  margin: 0 auto 10px;
+}
+
+/* =========================
+   Footer
+========================= */
+.footer {
+  padding: 30px 0;
+  text-align: center;
+  background: #f5f5f5;
+  font-size: 0.9rem;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 900px) {
+  .hero-inner,
+  .about-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h2 {
+    font-size: 2.4rem;
+  }
+
+  .skills-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .skills-list {
+    grid-template-columns: 1fr;
+  }
+}
